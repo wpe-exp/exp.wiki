@@ -17,7 +17,9 @@
 多数決で決めるデザインではなく、EXP にとって「正しい」デザインかどうかを重視する
 
 ### テーマに関するキーワード一覧
-＜画像アップ＞
+[![](https://lh6.googleusercontent.com/OXqbiUspqBI0tgvRD6QIAldPY_nX128LlThd50RwD2Jo8RVBGCOBcKcvCk35VXGrH3i2-5Lfzw=w2560-h1364)](https://lh6.googleusercontent.com/OXqbiUspqBI0tgvRD6QIAldPY_nX128LlThd50RwD2Jo8RVBGCOBcKcvCk35VXGrH3i2-5Lfzw=w2560-h1364 =640x)
+
+
 ### 重要なワード
 * Education
 * Experience
@@ -27,10 +29,10 @@
 WP-E (仮) の名前に意味は無い事やWP-Dとは別の目的を持っている事から、当グループの活動目的に則した名前を決定、EXP へと改める。
 
 ### EXP の由来やコンセプト
- (後に清野さんを中心にメンバー全員で共有)
+ (後にメンバー全員で共有)
 
 ### 名前及びロゴに関するキーワード一覧
-＜画像をアップ＞
+![](https://lh6.googleusercontent.com/bs6Uw-dgRaY5-s8FFlGdBkXVDC5as_bpr1txQwIaLC9yxMChyWJEYNtSsk22Zl6QZY-C=w2560-h1402)
 
 ### ロゴについて
 "体験・経験・成長・ステップアップをイメージしてEXPのロゴ作ってみました。
