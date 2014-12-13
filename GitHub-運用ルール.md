@@ -14,8 +14,7 @@
 * 仕様・要件が確定したものから登録
 * バグ報告
 * 詳細はコメントにて記載
-* ラベル(ここでは exp のものを挙げる)
-* design, refactor, bug, hotrfix, docs, feature		
+* ラベル : design, refactor, bug, hotrfix, docs, feature		
 
 ### 作業手順
 * 各自ローカルリポジトリの master にチェックアウト
