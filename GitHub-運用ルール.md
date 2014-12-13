@@ -17,13 +17,13 @@
 * ラベル : design, refactor, bug, hotrfix, docs, feature		
 
 ### 作業手順
-* 各自ローカルリポジトリの master にチェックアウト
-* `git pull` （新たに作業用ブランチを切る前に必ずリポジトリを最新化すること）
-* `git checkout -b <new branch name>` (作業ブランチの派生元は必ず master とする)
-* `git add <file name>` or `git add -A`
-* `git commit -m “commit message”`
-* `git push`
-* プルリクエスト作成、マージ
+1. 各自ローカルリポジトリの master にチェックアウト
+2. `git pull` （新たに作業用ブランチを切る前に必ずリポジトリを最新化すること）
+3. `git checkout -b <new branch name>` (作業ブランチの派生元は必ず master とする)
+4. `git add <file name>` or `git add -A`
+5. `git commit -m “commit message”`
+6. `git push`
+7. プルリクエスト作成、マージ
 
 #### ブランチ名の付け方
 ブランチの名前は担当する issue に付与されたラベル名を冒頭につけ、かつ具体的な名前にすること
@@ -37,8 +37,8 @@
 
 コミットメッセージにはそのコミットがどの issue の対応をしていたのかが分かるようにするため、issue のタイトルを必ず issue 番号も含めてコピペする	
 
-　　　　例1 : `git commit -m “#1260 TOPページ、ヘッダー、フッターの他言語対応”`
-　　　　例2 : `git commit -m “#24 fixed_データ登録時にcreated_atが作成されない”`
+　　　　 例1 : `git commit -m “#1260 TOPページ、ヘッダー、フッターの他言語対応”`
+　　　　 例2 : `git commit -m “#24 fixed_データ登録時にcreated_atが作成されない”`
 
 issue 番号をクリックすると該当する issue を見ることができる
 issue 番号は数字の前に ’#’ をつけないと issue にリンクされないので忘れずに！
@@ -46,12 +46,12 @@ issue 番号は数字の前に ’#’ をつけないと issue にリンクさ�
 ### プルリクエストについて
 #### 手順（後に作成）
 #### プルリク後のソースコードのレビュー方法
-ローカルで master にチェックアウト
-リモートブランチと同期
-master 上で該当するブランチをマージ `git merge <branch name>`
-チェック
-コンフリクトがなければ、OK
-コンフリクトがあった場合、解消してチェックの後コミット
+1. ローカルで master にチェックアウト
+2. リモートブランチと同期
+3. master 上で該当するブランチをマージ `git merge <branch name>`
+4. チェック
+5. コンフリクトがなければ、OK
+6. コンフリクトがあった場合、解消してチェックの後コミット
 
 ## 参考
 
