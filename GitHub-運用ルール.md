@@ -29,8 +29,8 @@
 #### ブランチ名の付け方
 ブランチの名前は担当する issue に付与されたラベル名を冒頭につけ、かつ具体的な名前にすること
 
-	例 : bug/reviews_size_on_menu_show
-	例 : design/add_color_variables_scss
+	例 : `bug/reviews_size_on_menu_show`
+	例 : `design/add_color_variables_scss`
 
 #### コミットと issue の紐付け
 * 1つの issue (チケット)に対して切るブランチは1つ (1チケット1ブランチ）
