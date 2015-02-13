@@ -14,7 +14,6 @@
 
 ### テーマデザイン
 多人数からの意見を効果的に含める為、マインドノートにてキーワードマップを作成。重要度の高いものをピックアップし、相容れないものを削ぎ落としてデザインのベースとする。
-多数決で決めるデザインではなく、EXP にとって「正しい」デザインかどうかを重視する
 
 ### テーマに関するキーワード一覧
 [![](https://lh6.googleusercontent.com/OXqbiUspqBI0tgvRD6QIAldPY_nX128LlThd50RwD2Jo8RVBGCOBcKcvCk35VXGrH3i2-5Lfzw=w2560-h1364)](https://lh6.googleusercontent.com/OXqbiUspqBI0tgvRD6QIAldPY_nX128LlThd50RwD2Jo8RVBGCOBcKcvCk35VXGrH3i2-5Lfzw=w2560-h1364 =640x)
