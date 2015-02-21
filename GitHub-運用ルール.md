@@ -12,7 +12,7 @@
 * 仕様・要件が確定したものから登録
 * バグ報告
 * 詳細はコメントにて記載
-* ラベル : design, refactor, bug, hotrfix, docs, feature		
+* ラベル : design, refactor, bug, hotfix, docs, feature, priorityHigh, priorityLow	
 
 ### 作業手順
 1. 各自ローカルリポジトリの master にチェックアウト
