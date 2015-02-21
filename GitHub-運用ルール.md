@@ -27,7 +27,7 @@
 
 ブランチの名前は担当する issue 番号を冒頭につけること
 
-	例 : `#14_coding_footer`
+	例 : $ git checkout -b "#14_coding_footer"
 
 #### コミットと issue の紐付け
 * 1つの issue (チケット)に対して切るブランチは1つ (1チケット1ブランチ）
@@ -35,9 +35,9 @@
 
 コミットメッセージにはそのコミットがどの issue の対応をしていたのかが分かるようにするため、 issue 番号を冒頭に付与し、作業内容を簡潔に記述すること	
 
-　　　　 例1 : `git commit -m “#1260 set variables at _config.scss”`
+        例1 : $ git commit -m “#1260 set variables at _config.scss”
 
-issue 番号(#1260, #24)をクリックすると該当する issue を参照することができる
+issue 番号(#1260)をクリックすると該当する issue を参照することができる
 
 ### プルリクエストについて
 #### 手順（後に作成）
