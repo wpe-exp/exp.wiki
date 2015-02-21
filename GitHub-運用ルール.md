@@ -25,9 +25,9 @@
 
 #### ブランチ名の付け方
 
-ブランチの名前は担当する issue 番号を冒頭につけること
+ブランチの名前は担当する issue に付与されたラベル名を冒頭につけ、以後は / (スラッシュ)で記述
 
-	例 : $ git checkout -b "#14_coding_footer"
+	例 : $ git checkout -b "feature/coding_footer"
 
 #### コミットと issue の紐付け
 * 1つの issue (チケット)に対して切るブランチは1つ (1チケット1ブランチ）
