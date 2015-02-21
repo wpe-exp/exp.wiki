@@ -35,7 +35,7 @@
 
 コミットメッセージにはそのコミットがどの issue の対応をしていたのかが分かるようにするため、 issue 番号を冒頭に付与し、作業内容を簡潔に記述すること	
 
-        例1 : $ git commit -m “#1260 set variables at _config.scss”
+	例1 : $ git commit -m “#1260 set variables at _config.scss”
 
 issue 番号(#1260)をクリックすると該当する issue を参照することができる
 
@@ -44,7 +44,7 @@ issue 番号(#1260)をクリックすると該当する issue を参照するこ
 #### プルリク後のソースコードのレビュー方法
 1. ローカルで master にチェックアウト
 2. リモートブランチと同期
-3. master 上で該当するブランチをマージ `git merge <branch name>`
+3. master 上で該当するブランチをマージ `$ git merge <branch name>`
 4. チェック
 5. コンフリクトがなければ、OK
 6. コンフリクトがあった場合、解消してチェックの後コミット
