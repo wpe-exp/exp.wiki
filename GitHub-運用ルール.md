@@ -12,7 +12,8 @@
 * 仕様・要件が確定したものから登録
 * バグ報告
 * 詳細はコメントにて記載
-* ラベル : design, refactor, bug, hotfix, docs, feature, priorityHigh, priorityLow	
+* ラベル : design, refactor, bug, hotfix, docs, feature, priorityHigh, priorityLow
+* issue をクローズするときは、クローズ理由を簡単にコメントしてからクローズすること(完了したのでクローズ、他の issue の引き継ぐ等)	
 
 ### 作業手順
 1. 各自ローカルリポジトリの master にチェックアウト
